@@ -13,6 +13,8 @@
     "@public-ui/components": "^4.6.0",
     "@public-ui/react": "^4.6.0",
     "@public-ui/theme-default": "^4.6.0",
+    "@tanstack/react-query": "^5.108.7",
+    "axios": "^1.22.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
