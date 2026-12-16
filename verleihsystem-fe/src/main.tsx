@@ -3,9 +3,10 @@ import { createRoot } from 'react-dom/client'
 import { register } from '@public-ui/components'
 import { defineCustomElements } from '@public-ui/components/loader'
 import { DEFAULT } from '@public-ui/theme-default'
-import './index.css'
+import 'virtual:uno.css'
 import App from './App.tsx'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
+import { BrowserRouter } from 'react-router'
 
 const rootElement = document.getElementById('root');
 
@@ -21,7 +22,9 @@ await register(DEFAULT, defineCustomElements, { environment: 'development' })
 createRoot(rootElement).render(
   <StrictMode>
     <QueryClientProvider client={queryClient}>
-      <App />
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
     </QueryClientProvider>
   </StrictMode>,
 )
