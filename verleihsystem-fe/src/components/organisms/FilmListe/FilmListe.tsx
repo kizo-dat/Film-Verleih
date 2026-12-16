@@ -1,5 +1,5 @@
-import type { Film } from "../../types/film"
-import { FilmCard } from "../molecules/FilmCard"
+import type { Film } from "../../../types/film"
+import { FilmCard } from "../../molecules/FilmCard/FilmCard"
 
 type FilmListeProps = {
   filme: Film[]

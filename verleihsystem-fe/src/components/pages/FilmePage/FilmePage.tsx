@@ -1,6 +1,6 @@
-import { useFilme } from "../../hooks/useFilme";
-import { FilmListe } from "../organisms/FilmListe";
-import { PageLayout } from "../templates/PageLayout";
+import { useFilme } from "../../../hooks/useFilme";
+import { FilmListe } from "../../organisms/FilmListe/FilmListe";
+import { PageLayout } from "../../templates/PageLayout";
 
 export function FilmePage() {
   const { data: filme, isPending, isError } = useFilme();

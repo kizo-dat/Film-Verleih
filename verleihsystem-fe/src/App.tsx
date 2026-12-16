@@ -1,7 +1,7 @@
 import { Navigate, Route, Routes } from 'react-router'
 import { Navbar } from './components/organisms/Navbar'
 import { AusleihePage } from './components/pages/AusleihePage'
-import { FilmePage } from './components/pages/FilmePage'
+import { FilmePage } from './components/pages/FilmePage/FilmePage'
 import { TestPage } from './components/pages/TestPage'
 
 function App() {

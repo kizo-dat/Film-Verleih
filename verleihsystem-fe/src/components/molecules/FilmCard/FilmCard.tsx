@@ -1,6 +1,6 @@
 import { KolCard } from "@public-ui/react"
-import type { Film } from "../../types/film"
-import { FskBadge } from "../atoms/FskBadge"
+import type { Film } from "../../../types/film"
+import { FskBadge } from "../../atoms/FskBadge/FskBadge"
 
 type FilmCardProps = {
   film: Film

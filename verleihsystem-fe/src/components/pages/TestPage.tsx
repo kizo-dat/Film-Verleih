@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { PageLayout } from '../templates/PageLayout'
 import type { Iso8601 } from '@public-ui/components'
-import { DateField } from '../atoms/DateField'
+import { DateField } from '../atoms/DateField/DateField'
 
 export function TestPage() {
     const [date, setDate] = useState<Iso8601>('2000-01-01')
