@@ -11,7 +11,7 @@ export function FilmListe({ filme }: FilmListeProps) {
     }
 
     return (
-        <ul className="mt-4 mb-0 grid list-none gap-4 p-0">
+        <ul className="m-0 grid list-none grid-cols-[repeat(auto-fill,minmax(min(100%,16rem),1fr))] gap-5 p-0">
             {filme.map((film) => (
                 <li key={film.id}>
                 <FilmCard film={film} />

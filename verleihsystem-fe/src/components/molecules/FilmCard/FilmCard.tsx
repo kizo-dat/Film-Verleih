@@ -8,7 +8,7 @@ type FilmCardProps = {
 
 export function FilmCard({ film }: FilmCardProps) {
   return (
-    <KolCard _label={film.titel} _level={3}>
+    <KolCard _label={film.titel} _level={3} className="h-full">
         <p className="mt-0 mb-3 text-muted">
             {film.genre} · {film.erscheinungsjahr}
         </p>

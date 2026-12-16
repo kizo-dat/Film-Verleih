@@ -9,8 +9,20 @@ export default defineConfig({
       muted: '#46545b',
       line: '#d5dce0',
       page: '#f2f5f6',
+      night: '#0c2b3d',
     },
   },
+  // Lochreihe wie am Rand eines Filmstreifens
+  rules: [
+    [
+      'perforation',
+      {
+        height: '2rem',
+        background:
+          "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32'%3E%3Crect x='8' y='10' width='16' height='12' rx='3' fill='%23f2f5f6'/%3E%3C/svg%3E\") repeat-x center",
+      },
+    ],
+  ],
   // Globale Grundlagen, die sich nicht als Klasse an einem Element ausdrücken lassen
   preflights: [
     {

@@ -1,3 +1,11 @@
 spring:
   application:
     name: verleihsystem
+  datasource:
+    url: jdbc:h2:file:./data/verleihsystem
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false

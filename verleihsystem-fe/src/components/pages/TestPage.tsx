@@ -8,8 +8,8 @@ export function TestPage() {
     
   return (
     <PageLayout titel="Test">
-      <div className="max-w-sm">
-        <p>Das ist der Datepicker-Test</p>
+      <div className="max-w-sm rounded-lg bg-white p-6">
+        <p className="mt-0">Das ist der Datepicker-Test</p>
         <DateField initialValue={date} onValidDate={setDate} />
       </div>
       <p className="mt-4 text-[0.875rem] text-muted">Wert in der Parent-Komponente: {date}</p>
