@@ -1,0 +1,62 @@
+.page {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.welcome {
+  width: min(100%, 36rem);
+  padding: clamp(2rem, 6vw, 4rem);
+  border: 1px solid #d5dce0;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 0.75rem 2.5rem rgb(0 35 58 / 8%);
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: #005a8f;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  color: #202020;
+  font-size: clamp(2rem, 6vw, 3rem);
+  line-height: 1.15;
+}
+
+.description {
+  margin: 1rem 0 2rem;
+  color: #46545b;
+  line-height: 1.6;
+}
+
+.date-field {
+  max-width: 24rem;
+}
+
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.value-check {
+  margin-top: 1rem;
+  color: #46545b;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+.saved-date {
+  margin-top: 1rem;
+  color: #46545b;
+  font-size: 0.875rem;
+}
