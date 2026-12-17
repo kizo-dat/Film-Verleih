@@ -6,7 +6,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import de.verleihsystem.film.application.port.in.FilmeAnzeigen;
+import de.verleihsystem.film.application.usecases.FilmeAnzeigen;
 
 @RestController
 @RequestMapping("/api/filme")

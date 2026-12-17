@@ -1,4 +1,4 @@
-package de.verleihsystem.film.application.port.out;
+package de.verleihsystem.film.application.ports;
 
 import java.util.List;
 

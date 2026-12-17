@@ -5,7 +5,7 @@ import java.util.List;
 import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Repository;
 
-import de.verleihsystem.film.application.port.out.FilmeLaden;
+import de.verleihsystem.film.application.ports.FilmeLaden;
 import de.verleihsystem.film.domain.Film;
 
 @Repository

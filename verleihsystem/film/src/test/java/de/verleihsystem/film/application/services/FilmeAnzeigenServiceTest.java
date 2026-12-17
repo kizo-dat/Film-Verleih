@@ -1,4 +1,4 @@
-package de.verleihsystem.film.application.service;
+package de.verleihsystem.film.application.services;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 

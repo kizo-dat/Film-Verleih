@@ -1,11 +1,11 @@
-package de.verleihsystem.film.application.service;
+package de.verleihsystem.film.application.services;
 
 import java.util.List;
 
 import org.springframework.stereotype.Service;
 
-import de.verleihsystem.film.application.port.in.FilmeAnzeigen;
-import de.verleihsystem.film.application.port.out.FilmeLaden;
+import de.verleihsystem.film.application.ports.FilmeLaden;
+import de.verleihsystem.film.application.usecases.FilmeAnzeigen;
 import de.verleihsystem.film.domain.Film;
 
 @Service
