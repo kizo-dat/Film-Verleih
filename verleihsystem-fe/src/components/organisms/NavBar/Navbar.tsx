@@ -3,13 +3,11 @@ import { KolNav } from "@public-ui/react"
 import { useEffect } from "react"
 import { useLocation, useNavigate } from "react-router"
 
-const LINKS = [
-  { ziel: '/filme', text: 'Filme' },
-  { ziel: '/ausleihe', text: 'Ausleihe' },
-  { ziel: '/test', text: 'Test' },
-]
+type NavbarProps = {
+  links: { path: string; titel: string }[]
+}
 
-export function Navbar() {
+export function Navbar({ links }: NavbarProps) {
   const navigate = useNavigate()
   const { pathname } = useLocation()
 
@@ -17,20 +15,20 @@ export function Navbar() {
     setCurrentLocation(pathname)
   }, [pathname])
 
-  const links = LINKS.map(({ ziel, text }) => ({
-    _label: text,
-    _href: ziel,
-    _active: pathname === ziel,
+  const routeLinks = links.map(({ path, titel }) => ({
+    _label: titel,
+    _href: path,
+    _active: pathname === path,
     _on: {
       onClick: (event: MouseEvent) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey) {
           return
         }
         event.preventDefault()
-        navigate(ziel)
+        navigate(path)
       },
     },
   }))
 
-  return <KolNav _label="Hauptnavigation" _links={links} />
+  return <KolNav _label="Hauptnavigation" _links={routeLinks} />
 }
