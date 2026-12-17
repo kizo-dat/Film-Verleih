@@ -22,6 +22,6 @@ class FilmController {
 
     @GetMapping
     List<FilmDto> alleFilme() {
-        return mapper.toFilmDtos(filmeAnzeigen.alleFilme());
+        return mapper.filmToDtos(filmeAnzeigen.alleFilme());
     }
 }

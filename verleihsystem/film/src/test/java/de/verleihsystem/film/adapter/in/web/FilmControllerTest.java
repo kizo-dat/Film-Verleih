@@ -12,12 +12,13 @@ import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
 import de.verleihsystem.film.domain.Film;
+import de.verleihsystem.film.factory.TestdatenFilmFactory;
 
 public class FilmControllerTest {
     @Test
     void liefertAlleFilmeAlsJson() throws Exception {
         // 1. Vorbereiten
-        Film film = new Film(1L, "Metropolis", "Science-Fiction", 1927, "Fritz Lang", 6);
+        Film film = TestdatenFilmFactory.metropolis();
         FilmController controller = new FilmController(
                 () -> List.of(film), Mappers.getMapper(FilmDtoMapper.class));
         MockMvc mockMvc = MockMvcBuilders.standaloneSetup(controller).build();

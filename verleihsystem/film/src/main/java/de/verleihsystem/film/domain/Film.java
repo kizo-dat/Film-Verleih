@@ -3,65 +3,44 @@ package de.verleihsystem.film.domain;
 import java.util.Objects;
 
 public class Film {
-    private final Long id;
-    private String titel;
-    private String genre;
-    private int erscheinungsjahr;
-    private String regisseur;
-    private int fsk;
+    private final FilmId id;
+    private final Titel titel;
+    private final Genre genre;
+    private final Erscheinungsjahr erscheinungsjahr;
+    private final Regisseur regisseur;
+    private final Fsk fsk;
 
-    public Film(Long id, String titel, String genre, int erscheinungsjahr, String regisseur, int fsk) {
+    public Film(FilmId id, Titel titel, Genre genre, Erscheinungsjahr erscheinungsjahr, Regisseur regisseur, Fsk fsk) {
         this.id = Objects.requireNonNull(id, "id fehlt");
-        this.titel = titel;
-        this.genre = genre;
-        this.erscheinungsjahr = erscheinungsjahr;
-        this.regisseur = regisseur;
-        this.fsk = fsk;
+        this.titel = Objects.requireNonNull(titel, "titel fehlt");
+        this.genre = Objects.requireNonNull(genre, "genre fehlt");
+        this.erscheinungsjahr = Objects.requireNonNull(erscheinungsjahr, "erscheinungsjahr fehlt");
+        this.regisseur = Objects.requireNonNull(regisseur, "regisseur fehlt");
+        this.fsk = Objects.requireNonNull(fsk, "fsk fehlt");
     }
 
-    // Getters and setters
-    public Long getId() {
+    public FilmId getId() {
         return id;
     }
 
-    public String getTitel() {
+    public Titel getTitel() {
         return titel;
     }
 
-    public void setTitel(String titel) {
-        this.titel = titel;
-    }
-
-    public String getGenre() {
+    public Genre getGenre() {
         return genre;
     }
 
-    public void setGenre(String genre) {
-        this.genre = genre;
-    }
-
-    public int getErscheinungsjahr() {
+    public Erscheinungsjahr getErscheinungsjahr() {
         return erscheinungsjahr;
     }
 
-    public void setErscheinungsjahr(int erscheinungsjahr) {
-        this.erscheinungsjahr = erscheinungsjahr;
-    }
-
-    public String getRegisseur() {
+    public Regisseur getRegisseur() {
         return regisseur;
     }
 
-    public void setRegisseur(String regisseur) {
-        this.regisseur = regisseur;
-    }
-
-    public int getFsk() {
+    public Fsk getFsk() {
         return fsk;
-    }
-
-    public void setFsk(int fsk) {
-        this.fsk = fsk;
     }
 
     @Override

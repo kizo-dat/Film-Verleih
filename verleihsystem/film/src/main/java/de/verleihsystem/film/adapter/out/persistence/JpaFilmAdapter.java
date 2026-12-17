@@ -21,7 +21,7 @@ class JpaFilmAdapter implements FilmeLaden {
 
     @Override
     public List<Film> ladeAlleFilme() {
-        return mapper.toFilme(repository.findAll(Sort.by("titel")));
+        return mapper.entitiesToFilme(repository.findAll(Sort.by("titel")));
     }
     
 }
