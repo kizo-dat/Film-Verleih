@@ -1,4 +1,4 @@
-package de.verleihsystem.film.domain;
+package de.verleihsystem.film.domain.valueobjects;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;

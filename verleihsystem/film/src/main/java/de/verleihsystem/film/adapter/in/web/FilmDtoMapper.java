@@ -7,7 +7,7 @@ import org.mapstruct.Mapping;
 import org.mapstruct.MappingConstants;
 import org.mapstruct.ReportingPolicy;
 
-import de.verleihsystem.film.domain.Film;
+import de.verleihsystem.film.domain.aggregates.Film;
 
 @Mapper(
     componentModel = MappingConstants.ComponentModel.SPRING,

@@ -1,4 +1,4 @@
-package de.verleihsystem.film.domain;
+package de.verleihsystem.film.domain.valueobjects;
 
 public record Regisseur(String wert) {
     public Regisseur {

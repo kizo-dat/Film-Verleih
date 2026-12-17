@@ -1,6 +1,6 @@
 import { Navigate, Route, Routes } from 'react-router'
 import { Header } from './components/organisms/Header/Header'
-import { Navbar } from './components/organisms/NavBar/Navbar'
+import { Navbar } from './components/organisms/Navbar/Navbar'
 import { ROUTES } from './routes'
 
 function App() {

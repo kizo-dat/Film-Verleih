@@ -1,4 +1,4 @@
-package de.verleihsystem.film.domain;
+package de.verleihsystem.film.domain.valueobjects;
 
 public record Genre(String wert) {
     public Genre {

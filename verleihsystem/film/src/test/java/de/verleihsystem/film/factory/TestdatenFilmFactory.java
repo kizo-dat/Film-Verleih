@@ -1,12 +1,12 @@
 package de.verleihsystem.film.factory;
 
-import de.verleihsystem.film.domain.Erscheinungsjahr;
-import de.verleihsystem.film.domain.Film;
-import de.verleihsystem.film.domain.FilmId;
-import de.verleihsystem.film.domain.Fsk;
-import de.verleihsystem.film.domain.Genre;
-import de.verleihsystem.film.domain.Regisseur;
-import de.verleihsystem.film.domain.Titel;
+import de.verleihsystem.film.domain.aggregates.Film;
+import de.verleihsystem.film.domain.valueobjects.Erscheinungsjahr;
+import de.verleihsystem.film.domain.valueobjects.FilmId;
+import de.verleihsystem.film.domain.valueobjects.Fsk;
+import de.verleihsystem.film.domain.valueobjects.Genre;
+import de.verleihsystem.film.domain.valueobjects.Regisseur;
+import de.verleihsystem.film.domain.valueobjects.Titel;
 
 public final class TestdatenFilmFactory {
     

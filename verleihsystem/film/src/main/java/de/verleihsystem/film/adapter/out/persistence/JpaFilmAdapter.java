@@ -6,7 +6,7 @@ import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Repository;
 
 import de.verleihsystem.film.application.ports.FilmeLaden;
-import de.verleihsystem.film.domain.Film;
+import de.verleihsystem.film.domain.aggregates.Film;
 
 @Repository
 class JpaFilmAdapter implements FilmeLaden {

@@ -1,4 +1,4 @@
-package de.verleihsystem.film.domain;
+package de.verleihsystem.film.domain.valueobjects;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
@@ -8,26 +8,26 @@ import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.NullSource;
 import org.junit.jupiter.params.provider.ValueSource;
 
-class GenreTest {
+class TitelTest {
 
     @Test
     void maximaleLaengeIstErlaubt() {
-        String wert = "a".repeat(100);
+        String wert = "a".repeat(255);
 
-        assertEquals(wert, new Genre(wert).wert());
+        assertEquals(wert, new Titel(wert).wert());
     }
 
     @Test
     void zuLangIstNichtErlaubt() {
-        String wert = "a".repeat(101);
+        String wert = "a".repeat(256);
 
-        assertThrows(IllegalArgumentException.class, () -> new Genre(wert));
+        assertThrows(IllegalArgumentException.class, () -> new Titel(wert));
     }
 
     @ParameterizedTest
     @NullSource
     @ValueSource(strings = {"", "   "})
     void leerIstNichtErlaubt(String wert) {
-        assertThrows(IllegalArgumentException.class, () -> new Genre(wert));
+        assertThrows(IllegalArgumentException.class, () -> new Titel(wert));
     }
 }

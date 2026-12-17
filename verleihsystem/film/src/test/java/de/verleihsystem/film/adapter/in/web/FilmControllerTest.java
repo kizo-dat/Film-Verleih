@@ -11,7 +11,7 @@ import org.mapstruct.factory.Mappers;
 import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 
-import de.verleihsystem.film.domain.Film;
+import de.verleihsystem.film.domain.aggregates.Film;
 import de.verleihsystem.film.factory.TestdatenFilmFactory;
 
 public class FilmControllerTest {

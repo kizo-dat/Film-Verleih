@@ -1,4 +1,4 @@
-package de.verleihsystem.film.domain;
+package de.verleihsystem.ausleihe.domain.valueobjects;
 
 public record FilmId(long wert) {
     public FilmId {

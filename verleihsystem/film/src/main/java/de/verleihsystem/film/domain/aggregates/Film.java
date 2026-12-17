@@ -1,6 +1,13 @@
-package de.verleihsystem.film.domain;
+package de.verleihsystem.film.domain.aggregates;
 
 import java.util.Objects;
+
+import de.verleihsystem.film.domain.valueobjects.Erscheinungsjahr;
+import de.verleihsystem.film.domain.valueobjects.FilmId;
+import de.verleihsystem.film.domain.valueobjects.Fsk;
+import de.verleihsystem.film.domain.valueobjects.Genre;
+import de.verleihsystem.film.domain.valueobjects.Regisseur;
+import de.verleihsystem.film.domain.valueobjects.Titel;
 
 public class Film {
     private final FilmId id;

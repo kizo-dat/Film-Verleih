@@ -7,7 +7,7 @@ import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.mapstruct.factory.Mappers;
 
-import de.verleihsystem.film.domain.Film;
+import de.verleihsystem.film.domain.aggregates.Film;
 import de.verleihsystem.film.factory.TestdatenFilmFactory;
 
 public class FilmDtoMapperTest {
