@@ -10,4 +10,8 @@ public record Fsk(int wert) {
             throw new IllegalArgumentException("Ungültige FSK: " + wert);
         }
     }
+
+    public boolean istFreigegebenFuer(int alter) {
+        return alter >= wert;
+    }
 }

@@ -1,7 +1,9 @@
 package de.verleihsystem.film.domain;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import org.junit.jupiter.api.Test;
 
@@ -25,5 +27,13 @@ class FilmTest {
                 new Erscheinungsjahr(1927), new Regisseur("Fritz Lang"), new Fsk(6)));
 
         assertEquals("id fehlt", fehler.getMessage());
+    }
+
+    @Test
+    void filmIstErstAbSeinerFskFreigegeben() {
+        Film film = TestdatenFilmFactory.dasBoot();
+
+        assertFalse(film.istFreigegebenFuer(11));
+        assertTrue(film.istFreigegebenFuer(12));
     }
 }

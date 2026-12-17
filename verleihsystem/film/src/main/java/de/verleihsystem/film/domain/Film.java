@@ -43,6 +43,10 @@ public class Film {
         return fsk;
     }
 
+    public boolean istFreigegebenFuer(int alter) {
+        return fsk.istFreigegebenFuer(alter);
+    }
+
     @Override
     public boolean equals(Object o) {
         if (this == o) {
