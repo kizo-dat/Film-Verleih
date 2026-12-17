@@ -4,31 +4,32 @@ import type { Iso8601 } from '@public-ui/components'
 
 type DateFieldProps = {
   initialValue: Iso8601 | null
-  onValidDate: (date: Iso8601) => void
+  error?: string
+  onChange: (date: Iso8601 | null) => void
 }
 
-export function DateField({ initialValue, onValidDate }: DateFieldProps) {
+export function DateField({ initialValue, error, onChange }: DateFieldProps) {
   const [value, setValue] = useState<Iso8601 | null>(initialValue)
-  const [hasError, setHasError] = useState(false)
+  const [isInvalid, setIsInvalid] = useState(false)
+  const [showError, setShowError] = useState(false)
 
   const handleInput = (event: Event) => {
     const input = event.target as HTMLInputElement
     // null statt undefined, sonst löscht KoliBri eine unvollständige Eingabe
     const newValue = input.value === '' ? null : (input.value as Iso8601)
     setValue(newValue)
-
-    if (input.validity.valid) {
-      setHasError(false)
-      if (newValue !== null) {
-        onValidDate(newValue)
-      }
-    }
+    setShowError(false)
+    onChange(newValue)
   }
 
   const handleBlur = (event: Event) => {
     const input = event.target as HTMLInputElement
-    setHasError(!input.validity.valid)
+    setIsInvalid(!input.validity.valid)
+    setShowError(true)
   }
+
+  const message = isInvalid ? 'Gib ein gültiges Datum ein.' : error
+  const hasError = showError && message !== undefined
 
   return (
     <KolInputDate
@@ -37,14 +38,7 @@ export function DateField({ initialValue, onValidDate }: DateFieldProps) {
       _name="date"
       _type="date"
       _touched={hasError}
-      _msg={
-        hasError
-          ? {
-              _type: 'error',
-              _description: 'Gib ein gültiges Datum ein.',
-            }
-          : undefined
-      }
+      _msg={hasError ? { _type: 'error', _description: message } : undefined}
       _on={{
         onInput: handleInput,
         onBlur: handleBlur,
